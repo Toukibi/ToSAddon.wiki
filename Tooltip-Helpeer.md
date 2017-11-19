@@ -3,6 +3,7 @@ Tooltip Helper is an add-on for displaying additional information on tooltips.
 ![Tooltip Helperのイメージ](https://github.com/Toukibi/ToSAddon/raw/ForImage/TooltipHelper_Rebuild/img/topimage_s_ja.jpg?raw=true)
 ## [Readme.md](https://github.com/Toukibi/ToSAddon/tree/master/TooltipHelper_Rebuild)
 ## 使い方・説明 (Japanese Documents)
+  * できること
   * [オリジナルからの変更点](https://github.com/Toukibi/ToSAddon/wiki/%5BTooltip-Helper%5D%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%81%8B%E3%82%89%E3%81%AE%E5%A4%89%E6%9B%B4%E7%82%B9)
   * [ツールチップに追加された情報の見方](https://github.com/Toukibi/ToSAddon/wiki/%5BTooltip-Helper%5D%E3%83%84%E3%83%BC%E3%83%AB%E3%83%81%E3%83%83%E3%83%97%E3%81%AB%E8%BF%BD%E5%8A%A0%E3%81%95%E3%82%8C%E3%81%9F%E6%83%85%E5%A0%B1%E3%81%AE%E8%A6%8B%E6%96%B9)
   * [設定画面について](https://github.com/Toukibi/ToSAddon/wiki/%5BTooltip-Helper%5D%E8%A8%AD%E5%AE%9A%E7%94%BB%E9%9D%A2%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)

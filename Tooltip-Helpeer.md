@@ -15,4 +15,4 @@ Tooltip Helper is an add-on for displaying additional information on tooltips.
   * [How to view information added to tooltips](https://github.com/Toukibi/ToSAddon/wiki/%5BTooltip-Helper%5DHow-to-view-information-added-to-tooltips)
   * About setting dialog
   * [Slash Commands](https://github.com/Toukibi/ToSAddon/wiki/%5BTooltip-Helper%5DSlash-Commands)
-  * How to switch to external recipe data of Magnum Opus
+  * [How to switch to external recipe data of Magnum Opus](https://github.com/Toukibi/ToSAddon/wiki/%5BTooltip-Helper%5DHow-to-switch-to-external-recipe-data-of-Magnum-Opus)

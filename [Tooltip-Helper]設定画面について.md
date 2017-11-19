@@ -1,4 +1,5 @@
 設定画面のイメージは下図のようになります  
+また、設定画面はコマンド **`/tth`** で開くことができます。
 ![設定画面のイメージ](https://github.com/Toukibi/ToSAddon/blob/ForImage/TooltipHelper_Rebuild/img/setting_ja.jpg)
 ## 言語設定
 現在、次の2項目から選ぶことができます。  

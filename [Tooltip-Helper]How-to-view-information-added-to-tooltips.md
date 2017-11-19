@@ -21,7 +21,7 @@ The information of the collection is displayed in the following three ways.
 * [White] Unfinished Collection
 * [Ash] Collection not yet registered
 ## Item Production Information  
-![Image of Item-production part](https://github.com/Toukibi/ToSAddon/blob/ForImage/TooltipHelper_Rebuild/img/recipe_ja.jpg)  
+![Image of Item-production part](https://github.com/Toukibi/ToSAddon/blob/ForImage/TooltipHelper_Rebuild/img/recipe_en.jpg)  
 The item production information is displayed in the following two ways.
 * [Item rank color] Those having a recipe letter
 * [Ash] Those not having a recipe book

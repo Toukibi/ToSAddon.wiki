@@ -9,12 +9,3 @@
 * 5分中断して1匹だけ敵を倒して、更に2分中断した場合は：<br>**3分に達していないため、オートリセット機能は動作しません。**
 
 なお、内部の蓄積データは1時間分なので、それ以上には遡ることができません。
-## 単位表記を用いる (デフォルト：OFF)
-レベルが高くなると、要求経験値が大きくなり、表示が横長になって邪魔になった経験はありませんか？
-この設定をONにすると、 **`現在/要求`**・**`最終取得`**・**`時給`** の3項目が「k, M, G」の表示になって表示スペースが短くなります。(下図参照)  
-  
-設定OFF(標準)  
-![設定OFFの場合のイメージ](https://github.com/Toukibi/ToSAddon/blob/ForImage/ExpViewer_Ex/img/topimage_ja.jpg?raw=true)  
-設定ON  
-![設定ONの場合のイメージ](https://github.com/Toukibi/ToSAddon/blob/ForImage/ExpViewer_Ex/img/use_metric_prefix_ja.jpg?raw=true)  
-なお、撮影のタイミングの違いで表示値に少し違いが出ていますが、同じ表示になるはずです。

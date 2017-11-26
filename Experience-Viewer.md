@@ -14,7 +14,7 @@ The Experience Viewer is an add-on for displaying information on experience valu
   * [Features.](https://github.com/Toukibi/ToSAddon/wiki/%5BExpViewer%5DFeatures.)
   * [Changes from the original version](https://github.com/Toukibi/ToSAddon/wiki/%5BExpViewer%5DChanges-from-the-original-version)
   * [How to read display items](https://github.com/Toukibi/ToSAddon/wiki/%5BExpViewer%5DHow-to-read-display-items)
-  * [About setting menu](https://github.com/Toukibi/ToSAddon/wiki/%5BExpViewer%5D)
+  * [About setting menu](https://github.com/Toukibi/ToSAddon/wiki/%5BExpViewer%5DAbout-setting-menu)
   * [Slash Commands](https://github.com/Toukibi/ToSAddon/wiki/%5BExpViewer%5DSlash-Commands)
   * [About calculation method](https://github.com/Toukibi/ToSAddon/wiki/%5BExpViewer%5DAbout-calculation-method)
   * [About auto reset](https://github.com/Toukibi/ToSAddon/wiki/%5BExpViewer%5DAbout-auto-reset)

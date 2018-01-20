@@ -6,7 +6,7 @@ Ver1.02からアイテムドロップ率の表示が可能になりました。
 **[ToolTip Helperのページ](https://github.com/Toukibi/ToSAddon/tree/master/tooltiphelper_toukibi)**に保管している**dropdata.xml**をダウンロードします。
 
 方法がわからない人や、手っ取り早くダウンロードしたい人は  
-　　**[dropdata.xmlをダウンロード](https://raw.githubusercontent.com/Toukibi/ToSAddon/master/tooltiphelper_toukibi/dropdata.xml)**  
+　　**[dropdata.xmlをダウンロード](https://github.com/Toukibi/ToSAddon/raw/master/tooltiphelper_toukibi/dropdata.xml)**  
 からダウンロードしてください。
 
 ## **2. dropdata.xmlを所定フォルダーに配置する**

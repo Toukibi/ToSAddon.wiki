@@ -9,6 +9,8 @@ Tooltip Helper is an add-on for displaying additional information on tooltips.
   * [設定画面について](https://github.com/Toukibi/ToSAddon/wiki/%5BTooltip-Helper%5D%E8%A8%AD%E5%AE%9A%E7%94%BB%E9%9D%A2%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
   * [コマンド一覧](https://github.com/Toukibi/ToSAddon/wiki/%5BTooltip-Helper%5D%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E4%B8%80%E8%A6%A7)
   * [マグナムオーパスの外部レシピデータへの切替方法](https://github.com/Toukibi/ToSAddon/wiki/%5BTooltip-Helper%5D%E3%83%9E%E3%82%B0%E3%83%8A%E3%83%A0%E3%82%AA%E3%83%BC%E3%83%91%E3%82%B9%E3%81%AE%E5%A4%96%E9%83%A8%E3%83%AC%E3%82%B7%E3%83%94%E3%83%87%E3%83%BC%E3%82%BF%E3%81%B8%E3%81%AE%E5%88%87%E6%9B%BF%E6%96%B9%E6%B3%95)
+  * [アイテムドロップ率の外部ファイルの適用方法](https://github.com/Toukibi/ToSAddon/wiki/%5BTooltip-Helper%5D%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E3%83%89%E3%83%AD%E3%83%83%E3%83%97%E7%8E%87%E3%81%AE%E5%A4%96%E9%83%A8%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E9%81%A9%E7%94%A8%E6%96%B9%E6%B3%95)
+
 ## Help documents (English Documents)
   * [Features.](https://github.com/Toukibi/ToSAddon/wiki/%5BTooltip-Helper%5DFeatures.)
   * [Changes from the original version](https://github.com/Toukibi/ToSAddon/wiki/%5BTooltip-Helper%5DChanges-from-the-original-version)

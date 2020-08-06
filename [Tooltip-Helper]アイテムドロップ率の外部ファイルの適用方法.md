@@ -3,7 +3,7 @@ Ver1.02からアイテムドロップ率の表示が可能になりました。
 # Ver1.08以降の場合(dropdata.tsvを読み込ませます)
 Ver1.07以前のdropdata.xmlを読み込ませる方法は[こちら](#ver107以前の場合dropdataxmlを読み込ませます)から
 
-## **1. dropdata.xmlをダウンロードする**
+## **1. dropdata.tsvをダウンロードする**
 
 **[ToolTip Helperのページ](https://github.com/Toukibi/ToSAddon/tree/master/tooltiphelper_toukibi)**に保管している**dropdata.tsv**をダウンロードします。
 

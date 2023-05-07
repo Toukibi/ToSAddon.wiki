@@ -7,7 +7,7 @@
 **[Tree of Savior (Japanese Ver.)\addons\koja_name_translater]**  
 です。
 また、翻訳アプリ(KoJaSimpleTranslater.exe)が格納されているフォルダーは  
-**[Tree of Savior (Japanese Ver.)\addons\koja_name_translater\KoJaSimpleTransrator]**
+**[Tree of Savior (Japanese Ver.)\addons\koja_name_translater\KoJaSimpleTransrator]**  
 です。  
 綴りなどを間違えていないかを確認してください。  
 (当方がフォルダー名やファイル名を故意に変更した際、何も表示されずにToSのみ起動することを確認しています。)

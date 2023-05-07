@@ -19,4 +19,4 @@ Ctrlキーを押している間だけキャラクター名や露店の名称を�
 
 ***
 ## もっと良い翻訳結果を得たい方へ(ただし、規約違反を行うことに自己責任を負っていただきます)
-[翻訳エンジンをGoogleからPapagoに変更する]()  
+[翻訳エンジンをGoogleからPapagoに変更する](https://github.com/Toukibi/ToSAddon/wiki/KoJaNameTranslater_UsePapago)  

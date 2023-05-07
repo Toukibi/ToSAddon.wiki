@@ -13,7 +13,7 @@ Ctrlキーを押している間だけキャラクター名や露店の名称を�
 ## よくありそうな質問
 [起動時に変なメッセージボックスが出るのですが・・・](https://github.com/Toukibi/ToSAddon/wiki/KoJaNameTranslater_%E5%A4%89%E3%81%AA%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9)  
 [タスクトレイに何も表示されません。エラーのメッセージボックスも出ません](https://github.com/Toukibi/ToSAddon/wiki/KoJaNameTranslater_%E4%BD%95%E3%82%82%E8%A1%A8%E7%A4%BA%E3%81%95%E3%82%8C%E3%81%AA%E3%81%84)  
-[なかなか翻訳が進みません]()  
+[なかなか翻訳が進みません](https://github.com/Toukibi/ToSAddon/wiki/KoJaNameTranslater_%E7%BF%BB%E8%A8%B3%E3%81%8C%E9%80%B2%E3%81%BE%E3%81%AA%E3%81%84)  
 [ゲームを終了してもSteam上で終了状態になりません]()  
 
 ***

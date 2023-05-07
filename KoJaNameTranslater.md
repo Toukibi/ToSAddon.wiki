@@ -1,4 +1,4 @@
-# KoJa Name Translater
+# KoJa Name Translater ヘルプドキュメント
 ## このアドオンは何？
 Ctrlキーを押している間だけキャラクター名や露店の名称を翻訳されたテキストに表示を入れ替えるアドオンです。
 ![翻訳結果のイメージ画像](https://github.com/Toukibi/ToSAddon/blob/ForImage/KoJaNameTranslater/img/TranslateImage.png)

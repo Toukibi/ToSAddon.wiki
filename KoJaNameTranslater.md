@@ -7,11 +7,12 @@ Ctrlキーを押している間だけキャラクター名や露店の名称を�
 このアドオンは**アドオンのみでは動作しません**。　以下のページをよく読んで導入を完了させてください。  
 [アドオン本体の導入](https://github.com/Toukibi/ToSAddon/wiki/KoJaNameTranslater_%E3%82%A2%E3%83%89%E3%82%AA%E3%83%B3%E3%81%AE%E5%B0%8E%E5%85%A5)  
 [翻訳アプリのダウンロードと導入](https://github.com/Toukibi/ToSAddon/wiki/KoJaNameTranslater_SettingApp)  
-[起動してみよう]()  
+[起動してみよう](https://github.com/Toukibi/ToSAddon/wiki/KoJaNameTranslater_%E8%B5%B7%E5%8B%95%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)  
 
 ***
 ## よくありそうな質問
 [起動時に変なメッセージボックスが出るのですが・・・]()  
+[タスクトレイに何も表示されません。エラーのメッセージボックスも出ません]()  
 [なかなか翻訳が進みません]()  
 [ゲームを終了してもSteam上で終了状態になりません]()  
 

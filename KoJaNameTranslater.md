@@ -6,7 +6,7 @@ Ctrlキーを押している間だけキャラクター名や露店の名称を�
 ## 導入方法
 このアドオンは**アドオンのみでは動作しません**。　以下のページをよく読んで導入を完了させてください。  
 [アドオン本体の導入](https://github.com/Toukibi/ToSAddon/wiki/KoJaNameTranslater_%E3%82%A2%E3%83%89%E3%82%AA%E3%83%B3%E3%81%AE%E5%B0%8E%E5%85%A5)  
-[翻訳アプリのダウンロードと導入]()  
+[翻訳アプリのダウンロードと導入](https://github.com/Toukibi/ToSAddon/wiki/KoJaNameTranslater_SettingApp)  
 [起動してみよう]()  
 
 ***

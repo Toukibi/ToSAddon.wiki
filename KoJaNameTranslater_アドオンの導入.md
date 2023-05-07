@@ -6,7 +6,7 @@
 ***
 ## 手動で導入したい方
 1. [ここのフォルダー](https://github.com/Toukibi/ToSAddon/tree/master/KoJaNameTranslater/ipf)からipfファイルをダウンロードして、ToSのインストールフォルダーにあるdataフォルダーに配置してください。  
-2. ToSのインストールフォルダーにあるaddonsフォルダーに**[koja_name_translater]**というフォルダーを作成してください。  
+2. ToSのインストールフォルダーにあるaddonsフォルダーに **[koja_name_translater]** というフォルダーを作成してください。  
   
   
 以上でアドオン本体の導入は完了です。
